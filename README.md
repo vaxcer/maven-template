@@ -31,4 +31,4 @@ Press Ctrl+C in the terminal to stop the server.
 
 - Set the project `groupId` and `artifactId` in [`pom.xml`](pom.xml).
 - Edit [`HelloController.kt`](src/main/kotlin/com/example/HelloController.kt) to change the route or response.
-- Set `port` under `[vaxcer.server]` in [`application.toml`](src/main/resources/application.toml) to change the HTTP port.
+- Set `port` under `[vaxcer.server]` in [`profile.toml`](src/main/resources/profile.toml) to change the HTTP port.

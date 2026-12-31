@@ -18,7 +18,7 @@
         <dependency>
             <groupId>org.vaxcer</groupId>
             <artifactId>vaxcer</artifactId>
-            <version>1.4.1</version>
+            <version>1.5.0</version>
         </dependency>
     </dependencies>
 
@@ -30,6 +30,18 @@
                 <artifactId>kotlin-maven-plugin</artifactId>
                 <version>${kotlin.version}</version>
                 <extensions>true</extensions>
+                <configuration>
+                    <compilerPlugins>
+                        <plugin>kotlinx-serialization</plugin>
+                    </compilerPlugins>
+                </configuration>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.jetbrains.kotlin</groupId>
+                        <artifactId>kotlin-maven-serialization</artifactId>
+                        <version>${kotlin.version}</version>
+                    </dependency>
+                </dependencies>
             </plugin>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>

@@ -1,6 +1,6 @@
 package com.example
 
-import io.vaxcer.runVaxcer
+import org.vaxcer.runVaxcer
 
 class App
 

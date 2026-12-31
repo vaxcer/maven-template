@@ -1,7 +1,7 @@
 package com.example
 
-import io.vaxcer.web.annotation.Controller
-import io.vaxcer.web.annotation.GetMapping
+import org.vaxcer.web.annotation.Controller
+import org.vaxcer.web.annotation.GetMapping
 
 @Controller
 class HelloController {
